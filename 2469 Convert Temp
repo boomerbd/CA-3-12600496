@@ -1,0 +1,13 @@
+
+double* convertTemprature(double celsius, int* returnsize){
+double* ans= malloc(2 * sizeof(double));
+
+ double kelvin =celsius + 273.15;
+ double fahrenheit  =(celsius * 9.0 /5.0)+ 32.0;
+ 
+ ans[0]  =kelvin; hai 
+ ans[1] =fahrenheit;
+ 
+ *retunSize = 2;
+ 
+ return ans;
